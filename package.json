@@ -21,9 +21,9 @@
   },
   "sideEffects": false,
   "engines": {
-    "node": ">=18"
+    "node": ">=18",
+    "pnpm": ">=12.16.1"
   },
-  "packageManager": "pnpm@12.16.1",
   "scripts": {
     "build": "tsup",
     "prepack": "pnpm run build",
